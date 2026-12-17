@@ -1,99 +1,276 @@
-# Quiz Integrador
+# 🎓 Quiz Integrador — ETEC Albert Einstein
 
-Projeto desenvolvido como parte do curso Técnico em Desenvolvimento de Sistemas da ETEC.
+![Status](https://img.shields.io/badge/Status-Concluído-success)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-API_REST-000000?logo=express)
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-Authentication-000000?logo=jsonwebtokens)
+![Git](https://img.shields.io/badge/Git-Versionamento-F05032?logo=git&logoColor=white)
+
+Sistema web educacional de perguntas e respostas desenvolvido como projeto integrador do curso Técnico em Desenvolvimento de Sistemas da **ETEC Albert Einstein**.
+
+**Projeto concluído e apresentado em 26 de novembro de 2026.**
+
+## 🌐 Demonstração e repositório oficial
+
+- [Acessar aplicação publicada](https://quizmaster-etec.netlify.app)
+- [Repositório oficial do projeto](https://github.com/Isabela-Jorge/Quiz_Integrador)
+- [Código-fonte do frontend](https://github.com/Isabela-Jorge/Quiz_Integrador/tree/Front-end)
+
+Este repositório representa minha participação no desenvolvimento do projeto acadêmico, com destaque para minhas contribuições em banco de dados, backend e integração de sistemas.
+
+> A disponibilidade da aplicação depende da manutenção dos serviços de hospedagem.
 
 ## 📌 Sobre o projeto
 
-O **Quiz Integrador** é um sistema de perguntas e respostas desenvolvido pelos alunos com o objetivo de aplicar, de forma integrada, os conhecimentos adquiridos durante o curso.
+O Quiz Integrador foi desenvolvido para auxiliar os alunos na revisão dos conteúdos do curso, disponibilizando quizzes organizados por disciplina, com questões aleatórias, controle de tempo, pontuação e acompanhamento dos resultados.
 
-O projeto envolve diferentes áreas do desenvolvimento de software, incluindo **Frontend, Backend, Banco de Dados, Testes e Documentação**.
+O projeto reuniu equipes de Frontend, Backend, Banco de Dados, Testes e Documentação, proporcionando uma experiência prática de desenvolvimento colaborativo de software.
 
-## 🎯 Objetivo
+## 👨‍💻 Minha atuação no projeto
 
-Desenvolver uma aplicação de quiz funcional, organizada e integrada, aplicando conceitos de desenvolvimento de sistemas, banco de dados, APIs, testes e documentação.
+**Luan Araújo — Líder da equipe de Banco de Dados e desenvolvedor Backend**
 
-## 🛠️ Tecnologias
+Durante o desenvolvimento, participei da estruturação do banco de dados, implementação das regras de negócio, desenvolvimento da API REST, integração entre sistemas e validação das funcionalidades.
 
-As tecnologias utilizadas no projeto serão definidas e documentadas ao longo do desenvolvimento.
+### Banco de dados
 
-* HTML
-* CSS
-* JavaScript
-* [Frontend]
-* [Backend]
-* [Banco de Dados]
+- Liderança e organização das atividades da equipe de banco de dados.
+- Modelagem relacional utilizando MySQL.
+- Desenvolvimento do Diagrama Entidade-Relacionamento (DER).
+- Organização dos scripts de criação e população das tabelas.
+- Implementação de chaves primárias, estrangeiras e restrições de integridade.
+- Desenvolvimento de stored procedures e triggers.
+- Implementação de consultas para sorteio de questões, resultados e ranking.
+- Validação da integridade dos registros.
+- Documentação da estrutura do banco de dados.
 
-## 🏗️ Estrutura do projeto
+### Backend
 
-```text
-quiz-integrador/
-│
-├── frontend/      # Interface da aplicação
-├── backend/       # Regras de negócio e APIs
-├── database/      # Scripts e arquivos relacionados ao banco de dados
-├── tests/         # Testes da aplicação
-├── docs/          # Documentação do projeto
-│
-├── .gitignore
-└── README.md
-```
+- Desenvolvimento de API REST utilizando Node.js e Express.
+- Integração entre a API e o banco de dados MySQL.
+- Implementação de autenticação com JWT e bcryptjs.
+- Desenvolvimento de rotas protegidas.
+- Implementação de regras relacionadas às tentativas e respostas dos alunos.
+- Validação de alternativas e bloqueio de respostas duplicadas.
+- Participação na implementação da recuperação de senha.
+- Testes de endpoints e tratamento de erros.
 
-## 🌿 Organização do Git
+### Infraestrutura e colaboração
 
-O projeto utiliza Git e GitHub para controle de versão.
+- Configuração de ambiente de desenvolvimento utilizando Linux Ubuntu.
+- Conexão remota com o servidor de banco de dados.
+- Participação na integração entre frontend, backend e banco de dados.
+- Versionamento utilizando Git e GitHub.
+- Organização de branches e Pull Requests.
+- Testes e documentação técnica.
 
-### Branches principais
+## 📊 Banco de dados em números
 
-* `main` — versão estável do projeto
-* `develop` — branch utilizada para integração do desenvolvimento
+| Indicador | Quantidade |
+| --- | ---: |
+| Módulos do curso | 3 |
+| Disciplinas contempladas | 20 |
+| Quizzes cadastrados | 20 |
+| Questões por quiz | 60 |
+| Total de questões | 1.200 |
+| Questões fáceis | 400 |
+| Questões médias | 400 |
+| Questões difíceis | 400 |
+| Alternativas cadastradas | 4.800 |
+| Alternativas corretas | 1.200 |
+| Questões sorteadas por tentativa | 10 |
 
-As funcionalidades serão desenvolvidas em branches específicas e posteriormente integradas à `develop` por meio de Pull Requests.
+Os dados foram conferidos por meio de consultas SQL de auditoria, verificando a distribuição das questões, a quantidade de alternativas e a existência de uma alternativa correta por questão.
 
-Exemplo:
+## 🎯 Funcionalidades entregues
 
-```text
-develop
-   │
-   ├── feature/login
-   ├── feature/quiz
-   ├── feature/ranking
-   └── feature/api-questoes
-```
+- Cadastro e autenticação de usuários.
+- Acesso a rotas protegidas por token.
+- Recuperação de senha por e-mail.
+- Listagem de disciplinas e quizzes.
+- Sorteio de 10 questões por tentativa.
+- Limite de 30 segundos por questão.
+- Validação das alternativas enviadas.
+- Bloqueio de respostas duplicadas.
+- Retomada de tentativas com preservação do tempo restante.
+- Registro de respostas, acertos e pontuação.
+- Exibição de resultados e ranking por quiz.
+- Perfil do usuário.
+- Interface responsiva.
 
-## 👥 Equipes
+## 🛠️ Tecnologias utilizadas
 
-O projeto é dividido em equipes responsáveis por diferentes áreas:
+| Área | Tecnologias |
+| --- | --- |
+| Frontend | React, Vite, JavaScript, HTML e Tailwind CSS |
+| Navegação | React Router |
+| Backend | Node.js e Express |
+| Banco de dados | MySQL |
+| Driver de conexão | mysql2 |
+| Autenticação | JWT e bcryptjs |
+| Envio de e-mails | Nodemailer |
+| Variáveis de ambiente | dotenv |
+| Ferramentas de desenvolvimento | VS Code, MySQL Workbench e Thunder Client |
+| Controle de versão | Git e GitHub |
+| Publicação do frontend | Netlify |
+| Infraestrutura | Linux Ubuntu |
 
-* **Frontend** — desenvolvimento da interface
-* **Backend** — desenvolvimento da lógica e APIs
-* **Banco de Dados** — modelagem e gerenciamento dos dados
-* **Testes** — validação e testes do sistema
-* **Documentação** — documentação e registros do projeto
+## 🏗️ Arquitetura da aplicação
 
-## 📋 Desenvolvimento
+**Frontend — React**
 
-As tarefas serão organizadas por meio de Issues e acompanhadas pela equipe durante o desenvolvimento.
+Responsável pela interface, navegação, interação com os usuários e consumo da API.
 
-### Fluxo de desenvolvimento
+⬇️ Requisições HTTP / JSON
 
-```text
-Issue
-  ↓
-Branch da funcionalidade
-  ↓
-Desenvolvimento
-  ↓
-Commit
-  ↓
-Pull Request
-  ↓
-Revisão
-  ↓
-develop
-  ↓
-main
-```
+**Backend — Node.js e Express**
 
-## 📅 Prazo
+Responsável pela autenticação, validação das requisições, regras de negócio e comunicação com o banco de dados.
 
-O projeto possui como prazo de entrega **26 de novembro de 2026**.
+⬇️ Consultas SQL / mysql2
+
+**Banco de Dados — MySQL**
+
+Responsável pela persistência, integridade e relacionamento dos dados da aplicação.
+
+## ⚙️ Organização do backend
+
+O backend foi estruturado em camadas para facilitar a organização, manutenção e evolução do código.
+
+| Camada | Responsabilidade |
+| --- | --- |
+| Routes | Definição dos endpoints da API |
+| Controllers | Processamento das requisições e respostas |
+| Models | Consultas e persistência dos dados |
+| Middlewares | Autenticação e validações |
+| Config | Configurações de conexão e serviços |
+
+## 🗄️ Modelagem do banco de dados
+
+| Tabela | Responsabilidade |
+| --- | --- |
+| `usuario` | Cadastro e autenticação dos usuários |
+| `disciplina` | Organização das disciplinas do curso |
+| `quiz` | Quizzes associados às disciplinas |
+| `questao` | Enunciados, dificuldade, pontuação e tempo limite |
+| `alternativa` | Alternativas disponíveis para cada questão |
+| `tentativa` | Controle das execuções dos quizzes |
+| `tentativa_questao` | Questões sorteadas e ordem de apresentação |
+| `resposta_aluno` | Registro das respostas dos alunos |
+| `recuperacao_senha` | Controle dos tokens de recuperação de senha |
+
+O ranking é calculado a partir dos dados das tentativas, sem a necessidade de uma tabela exclusiva para armazená-lo.
+
+### Stored procedures
+
+| Procedure | Finalidade |
+| --- | --- |
+| `sp_iniciar_tentativa` | Inicialização de uma tentativa |
+| `sp_registrar_resposta` | Registro e validação de respostas |
+| `sp_finalizar_tentativa` | Finalização da tentativa |
+
+### Triggers
+
+| Trigger | Finalidade |
+| --- | --- |
+| `trg_validar_status_tentativa` | Validação do status da tentativa |
+| `trg_validar_alteracao_resposta` | Controle de alterações nas respostas |
+
+## 📂 Estrutura do repositório
+
+A branch principal disponibiliza os seguintes diretórios:
+
+- [`backend/`](./backend) — Código-fonte da API REST.
+- [`database/`](./database) — Scripts SQL, modelagem e documentação.
+  - `docs/` — Documentação do banco de dados.
+  - `model/` — Materiais de modelagem.
+  - `sql/` — Scripts de criação, consultas, procedures, triggers, população e testes.
+- `README.md` — Apresentação e documentação geral do projeto.
+
+O código-fonte da interface está disponível na branch [Front-end do repositório oficial](https://github.com/Isabela-Jorge/Quiz_Integrador/tree/Front-end).
+
+## 🧪 Testes e validações
+
+Durante o desenvolvimento, foram realizados testes manuais no banco de dados, na API e na aplicação integrada.
+
+| Cenário | Comportamento esperado |
+| --- | --- |
+| Cadastro e login | Autenticação do usuário |
+| Requisição sem token | Bloqueio de acesso protegido |
+| Sorteio de questões | Seleção de 10 questões |
+| Alternativa inválida | Rejeição da resposta |
+| Resposta duplicada | Bloqueio do registro |
+| Expiração do tempo | Respeito ao limite estabelecido |
+| Retomada de tentativa | Preservação do tempo restante |
+| Finalização do quiz | Registro da pontuação |
+| Recuperação de senha | Redefinição de credenciais |
+| Consulta ao ranking | Exibição dos resultados |
+
+Também foram desenvolvidas consultas SQL de auditoria para verificar a consistência dos dados cadastrados.
+
+## 🔐 Segurança
+
+- Armazenamento de senhas utilizando hash.
+- Autenticação baseada em JWT.
+- Proteção de rotas da API.
+- Validação das informações recebidas.
+- Tokens de recuperação de senha com validade e uso único.
+- Invalidação de sessões anteriores após redefinição de senha.
+- Limitação de requisições em endpoints.
+- Configuração de credenciais por variáveis de ambiente.
+- Backups do banco de dados no servidor.
+
+> Arquivos `.env`, senhas, tokens e demais credenciais não devem ser publicados no repositório.
+
+## 🌿 Desenvolvimento colaborativo
+
+O desenvolvimento foi organizado por áreas de responsabilidade:
+
+| Equipe | Responsabilidade |
+| --- | --- |
+| Frontend | Interface e integração com a API |
+| Backend | API REST e regras de negócio |
+| Banco de Dados | Modelagem, scripts SQL e integridade |
+| Testes | Validação das funcionalidades |
+| Documentação | Registros técnicos e materiais de apoio |
+
+As contribuições foram organizadas utilizando branches, commits e Pull Requests, permitindo a revisão e integração das funcionalidades.
+
+O histórico completo do desenvolvimento coletivo está disponível no [repositório oficial do Quiz Integrador](https://github.com/Isabela-Jorge/Quiz_Integrador).
+
+## 📚 Conhecimentos aplicados
+
+- Desenvolvimento Full Stack.
+- Modelagem de bancos de dados relacionais.
+- Linguagem SQL.
+- Desenvolvimento de APIs REST.
+- Autenticação e autorização.
+- Integridade e persistência de dados.
+- Regras de negócio.
+- Testes de software.
+- Infraestrutura Linux.
+- Versionamento de código.
+- Documentação técnica.
+- Liderança e trabalho em equipe.
+
+## 🏁 Status do projeto
+
+**Concluído e apresentado em 26 de novembro de 2026.**
+
+O projeto foi entregue como parte das atividades acadêmicas do curso Técnico em Desenvolvimento de Sistemas da ETEC Albert Einstein.
+
+## 👤 Autor deste portfólio
+
+**Luan Araújo**
+
+Tecnólogo em Análise e Desenvolvimento de Sistemas | Desenvolvedor Backend | Banco de Dados
+
+[GitHub](https://github.com/Luanlhp777) · [LinkedIn](https://www.linkedin.com/in/luan-pereira-24a8ba86/)
+
+---
+
+Projeto acadêmico desenvolvido coletivamente pelos alunos do curso Técnico em Desenvolvimento de Sistemas da **ETEC Albert Einstein**.
+
+Este repositório preserva os créditos da equipe e apresenta minha experiência e contribuição técnica durante o desenvolvimento do Quiz Integrador.
