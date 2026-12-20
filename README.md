@@ -20,7 +20,39 @@ Sistema web educacional de perguntas e respostas desenvolvido como projeto integ
 
 Este repositório representa minha participação no desenvolvimento do projeto acadêmico, com destaque para minhas contribuições em banco de dados, backend e integração de sistemas.
 
-> A disponibilidade da aplicação depende da manutenção dos serviços de hospedagem.
+> O frontend foi publicado no Netlify. A API e o banco de dados dependem do servidor Linux, que pode estar desligado. As capturas abaixo documentam a aplicação em funcionamento.
+
+## 📸 Demonstração da aplicação
+
+Capturas da versão acadêmica em funcionamento, registradas em 20 de dezembro de 2026. As imagens permitem conhecer a aplicação mesmo quando o servidor estiver desligado.
+
+### Autenticação e cadastro
+
+| Login | Cadastro |
+| :---: | :---: |
+| ![Login](docs/screenshots/01-quizLogin.png) | ![Cadastro](docs/screenshots/02-quizSignUp.png) |
+
+### Recuperação de senha
+
+<img src="docs/screenshots/03-quizRecuperacaoSenha.png" alt="Tela de recuperação de senha" width="480">
+
+### Dashboard e disciplinas
+
+| Dashboard | Disciplinas |
+| :---: | :---: |
+| ![Dashboard](docs/screenshots/04-quizHome.png) | ![Disciplinas](docs/screenshots/05-quizDisciplina.png) |
+
+### Realização do quiz e resultado
+
+| Questão com cronômetro | Resultado final |
+| :---: | :---: |
+| ![Tentativa](docs/screenshots/06-quizTentativa.png) | ![Resultado](docs/screenshots/07-quizFinalizado.png) |
+
+### Ranking e perfil
+
+| Ranking geral | Perfil do usuário |
+| :---: | :---: |
+| ![Ranking](docs/screenshots/08-quizRanking.png) | ![Perfil](docs/screenshots/09-quizPerfil.png) |
 
 ## 📌 Sobre o projeto
 
@@ -96,7 +128,7 @@ Os dados foram conferidos por meio de consultas SQL de auditoria, verificando a 
 - Bloqueio de respostas duplicadas.
 - Retomada de tentativas com preservação do tempo restante.
 - Registro de respostas, acertos e pontuação.
-- Exibição de resultados e ranking por quiz.
+- Exibição de resultados por quiz e ranking geral.
 - Perfil do usuário.
 - Interface responsiva.
 
@@ -187,6 +219,7 @@ A branch principal disponibiliza os seguintes diretórios:
   - `docs/` — Documentação do banco de dados.
   - `model/` — Materiais de modelagem.
   - `sql/` — Scripts de criação, consultas, procedures, triggers, população e testes.
+- [`docs/screenshots/`](./docs/screenshots) — Capturas da aplicação em funcionamento.
 - `README.md` — Apresentação e documentação geral do projeto.
 
 O código-fonte da interface está disponível na branch [Front-end do repositório oficial](https://github.com/Isabela-Jorge/Quiz_Integrador/tree/Front-end).
